@@ -9,7 +9,7 @@ Explore how computers "see" images by understanding pixels, grayscale, and RGB c
 - **What Is an Image?**  
   Images are made up of tiny dots called **pixels**. Each pixel contains numeric values representing brightness or color. Computers interpret these numbers to process and analyze images.  
 
-  > ![Zoomed Pixels](zoomed_pixels.png)  
+  > ![Zoomed Pixels](zoomed_in.png)  
   *Visual: Original image alongside a zoomed-in section showing individual pixels.*
 
 - **Images as Numbers**  
